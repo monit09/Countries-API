@@ -1,0 +1,29 @@
+.country-detailss{
+    display:flex;
+    justify-content: space-evenly;
+ 
+}
+.country-detailss img{
+    width:400px;
+    height: 400px;
+}
+.navigatee{
+    background-color: white;
+    width:180px;
+    height: 50px;
+    font-family: Nunito, sans-serif;
+    font-size: 15px;
+     background:#ebebeb;
+  background-image:linear-gradient(to right, #ebebeb 0%, #ffffff 20%, #ebebeb 40%, #ebebeb 100%);
+  background-repeat:no-repeat;
+}
+ .country-detailss img{
+  background:#ebebeb;
+  background-image:linear-gradient(to right, #ebebeb 0%, #ffffff 20%, #ebebeb 40%, #ebebeb 100%);
+  background-repeat:no-repeat;
+}
+.details-text-containerr{
+  background:#ebebeb;
+  background-image:linear-gradient(to right, #ebebeb 0%, #ffffff 20%, #ebebeb 40%, #ebebeb 100%);
+  background-repeat:no-repeat;
+}
